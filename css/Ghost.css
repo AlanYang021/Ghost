@@ -1,0 +1,266 @@
+body{
+	background: #ccc;
+}
+header{
+	height: 222px;
+	background: url(../img/banner.jpg) no-repeat;
+	background-size: cover;
+	display: flex;
+	justify-content: center;
+	align-items: center;
+}
+nav{
+	height: 56px;
+	background: #fff;
+	text-align: center;
+	line-height: 56px;
+	border-top: 1px solid #ebebeb;
+	border-bottom: 2px solid #ebebeb;
+	display: flex;
+	justify-content: center;
+/*	align-items: center;*/
+}
+nav img{
+	align-self: center;
+	display: none;
+}
+nav a{
+	height: 56px;
+	font-size: 14px;
+	color: #000;
+	padding: 0 20px;
+}
+@media screen and (max-width: 750px) {
+	nav a{
+		display: none;
+	}
+	nav img{
+		display: block;
+	}
+
+}
+nav a:hover{
+	color:#e67e22;
+}
+nav a:first-child{
+	border-bottom:2px solid #e67e22;
+}
+.mune{
+	display: flex;
+	padding: 0 60px;
+}
+.mune article{
+	width: 66%;
+	margin-right: 30px;
+}
+.main{
+	background: #fff;
+	margin-top: 35px;
+	padding: 0 45px 44px 35px;
+}
+.main h1{
+	font-size: 32px;
+	font-weight: 100;
+	color: #303030;
+	line-height: 77px;
+	text-align: center;
+	padding-top: 13px;
+}
+.main h2{
+	font-size: 12px;
+	line-height: 12px;
+	text-align: center;
+	color: #959595;
+	font-weight: 100;
+}
+.main h2 a.name{
+	color:#e67e22;
+}
+.main img.con{
+	width: 100%;
+	padding-top: 36px;
+}
+.main img.blue{
+	width: 100%;
+	padding-top: 36px;
+}
+
+.main p{
+	font-size: 16px;
+	color: #444443;
+	line-height: 30px;
+	padding-top: 35px;
+	padding-bottom: 30px;
+}
+.read{
+	display: block;
+	width: 86px;
+	height: 36px;
+	background: #e67e22;
+	color: #ffffff;
+	text-align: center;
+	line-height: 36px;
+	border-radius: 3px;
+} 
+.read:hover{
+	background: #333;
+}
+.main .line{
+	margin: 30px 0;
+	background: #ebebeb;
+	height: 1px;
+}
+.mune aside{
+	width: 34%;
+}
+aside .top{
+	margin-top: 35px;
+	padding:14px 28px 0 30px;
+	background: #fff;
+}
+.top h3{
+	font-size: 16px;
+	font-weight: 100;
+	color: #303030;
+	line-height: 37px;
+	background: url(../img/h3_bg.png) no-repeat left bottom;
+}
+.top .bg{
+	height: 1px;
+	background: url(../img/r_bg.png) repeat left bottom;
+}
+aside .top p{
+	font-size: 12px;
+	color: #505050;
+	line-height: 25px;
+	padding-top: 16px; 
+}
+aside .top p img{
+	display: inline-block;
+}
+aside .top p a{
+	color: #e67e22;
+}
+aside .top p a:hover{
+	text-decoration:underline;
+}
+aside .first{
+	padding-bottom: 24px;
+}
+aside .middle{
+	padding-bottom: 22px;
+}
+aside .middle a{
+	width: 100%;
+	margin-bottom: 21px;
+	margin-top: 21px;
+}
+aside .botm{
+	padding-bottom: 28px;
+}
+
+.botm .radiu{
+	display: flex;
+	flex-wrap: wrap;
+	padding-top: 21px;
+}
+.botm .radiu a{
+	margin-right: 10px;
+	line-height: 25px;
+	border:1px solid #ebebeb;
+	padding-left: 6px;
+	padding-right: 6px;
+	height: 25px;
+	color: #959595;
+	margin-bottom: 7px;
+}
+@media screen and (max-width: 980px){
+	.mune{
+		flex-direction: column;
+	}
+	.mune aside,article{
+		width: 100%;
+	}
+}
+article .page{
+	padding-top: 35px;
+	padding-bottom: 35px;
+	display: flex;
+	justify-content: center;
+}
+article .page  a.one{
+	line-height:36px;
+	margin-right: 7px;
+	width: 126px; 
+}
+article .page  a:last-child{
+	width:36px; 
+}
+/*footer*/
+footer{
+	background: #202020;
+	padding-left: 90px;
+	display: flex;
+	border-bottom: 1px solid #303030;
+}
+footer .top h3{
+	font-size: 22px;
+	color: #fff;
+	line-height:37px;
+	padding-top: 28px;
+}
+footer .top .bg{
+	background: url(../img/foot_bg.png) left bottom;
+}
+footer .foot_top p{
+	font-size: 14px;
+	color: #959595;
+	line-height: 23px;
+	padding-top: 22px;
+	border-bottom: 1px dashed #303030;
+	padding-bottom: 16px;
+}
+footer .foot_top p span{
+	color: #505050;
+}
+footer .top{
+	flex: 1;
+	margin-right: 88px;
+}
+footer .foot_middle .list a{
+	border-color: #303030;
+}
+footer .foot_botm p{
+	font-size: 14px;
+	color: #959595;
+	border-bottom: 1px dashed #303030;
+	display: flex;
+	flex-wrap: wrap;
+	padding-top: 20px;
+	padding-bottom: 18px;
+
+}
+footer .foot_botm p a{
+	display: block;
+	margin-right: 28px;
+	line-height: 30px;
+	color: #959595;
+}
+footer .foot_botm p.last{
+	border-bottom: none;
+}
+@media screen and (max-width: 750px){
+	footer{
+		flex-direction: column;
+		width: 100%;
+	}
+}
+/*footer_bar*/
+.footer_bar{
+	background: #111111;
+	font-size: 12px;
+	color: #555555;
+	line-height: 80px;
+	text-align: center;
+}
+
